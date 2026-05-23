@@ -96,6 +96,13 @@ pyinstaller arpa_route_finder.spec --clean --noconfirm
 
 ---
 
+## 🌐 相关链接
+
+- 作者主页：[hjtr7mymht-dot.github.io](https://hjtr7mymht-dot.github.io/)
+- GitHub 仓库：[ARPA-FOR-WOA](https://github.com/hjtr7mymht-dot/ARPA-FOR-WOA)
+
+---
+
 ## 📄 License
 
 MIT License
