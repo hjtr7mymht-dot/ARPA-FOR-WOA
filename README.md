@@ -4,6 +4,8 @@
 
 基于 ARPA（Aircraft Route Profit Analyzer）完整数据库，支持 227,020 条航线 × 102 种机型的多维度筛选、排序、详情查看与 CSV 导出。
 
+🌐 **作者主页：** [hjtr7mymht-dot.github.io](https://hjtr7mymht-dot.github.io/)
+
 ---
 
 ## ✨ 功能特性
