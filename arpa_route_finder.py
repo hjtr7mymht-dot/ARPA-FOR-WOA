@@ -698,6 +698,15 @@ class ARPARouteFinder(tk.Tk):
                                      padx=8, pady=1)
         self.source_badge.pack(side="right")
 
+        link_label = tk.Label(title_frame,
+                              text="  hjtr7mymht-dot.github.io  ",
+                              font=(_SYSTEM_FONT, _FONT_SIZE_BASE - 1),
+                              fg=COLORS["fg_secondary"],
+                              bg=COLORS["bg_primary"],
+                              cursor="hand2")
+        link_label.pack(side="right", padx=4)
+        link_label.bind("<Button-1>", lambda e: os.startfile("https://hjtr7mymht-dot.github.io/"))
+
         # ---- 筛选卡片 ----
         filter_card, filter_inner = self._create_card(
             self, " 筛选条件 ",
